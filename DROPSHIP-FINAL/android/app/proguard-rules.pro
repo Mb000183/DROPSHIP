@@ -1,0 +1,5 @@
+-keep class com.getcapacitor.**{*;}
+-keep class com.mian.omnichannel.**{*;}
+-keep class com.google.firebase.**{*;}
+-keepclassmembers class *{@android.webkit.JavascriptInterface <methods>;}
+-keepattributes Signature,*Annotation*,SourceFile,LineNumberTable

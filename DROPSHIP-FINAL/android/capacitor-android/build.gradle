@@ -1,0 +1,5 @@
+apply plugin:'com.android.library'
+apply plugin:'kotlin-android'
+android{namespace "com.getcapacitor";compileSdk rootProject.ext.compileSdkVersion;defaultConfig{minSdkVersion rootProject.ext.minSdkVersion;targetSdkVersion rootProject.ext.targetSdkVersion};compileOptions{sourceCompatibility JavaVersion.VERSION_17;targetCompatibility JavaVersion.VERSION_17};kotlinOptions{jvmTarget='17'}}
+repositories{google();mavenCentral()}
+dependencies{implementation "androidx.appcompat:appcompat:$androidxAppCompatVersion";implementation "androidx.core:core-ktx:$androidxCoreVersion";implementation "androidx.core:core-splashscreen:$coreSplashScreenVersion";implementation "androidx.fragment:fragment-ktx:$androidxFragmentVersion";implementation "androidx.webkit:webkit:$androidxWebkitVersion";implementation "com.google.code.gson:gson:2.10.1"}

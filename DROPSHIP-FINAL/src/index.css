@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+*{margin:0;padding:0;box-sizing:border-box}
+html,body,#root{height:100%;width:100%;background:#0f172a;color:#e2e8f0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;-webkit-tap-highlight-color:transparent;overflow:hidden}
+::-webkit-scrollbar{width:4px;height:4px}::-webkit-scrollbar-track{background:#1e293b}::-webkit-scrollbar-thumb{background:#475569;border-radius:2px}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.card{background:#1e293b;border:1px solid #334155;border-radius:12px;padding:16px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:#4f46e5}
+.btn-primary{background:linear-gradient(135deg,#6366f1,#8b5cf6);color:#fff;padding:8px 16px;border-radius:8px;border:none;cursor:pointer;font-weight:600;font-size:.875rem;display:inline-flex;align-items:center;gap:6px;transition:opacity .2s,transform .15s}
+.btn-primary:hover{opacity:.9;transform:translateY(-1px)}.btn-primary:active{transform:translateY(0)}.btn-primary:disabled{opacity:.5;cursor:not-allowed}
+.btn-secondary{background:#1e293b;color:#94a3b8;padding:8px 16px;border-radius:8px;border:1px solid #334155;cursor:pointer;font-size:.875rem;display:inline-flex;align-items:center;gap:6px;transition:background .2s}
+.btn-secondary:hover{background:#263148;color:#e2e8f0}
+.nav-item{display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:10px;cursor:pointer;color:#64748b;font-size:.875rem;font-weight:500;border:1px solid transparent;background:none;width:100%;text-align:left;transition:all .2s;margin-bottom:2px}
+.nav-item:hover{background:#1e293b;color:#e2e8f0}
+.nav-item.active{background:rgba(99,102,241,.15);color:#818cf8;border-color:rgba(99,102,241,.25)}
+.badge-published{background:rgba(16,185,129,.15);color:#10b981;border:1px solid rgba(16,185,129,.3);padding:2px 7px;border-radius:20px;font-size:.65rem;font-weight:600}
+.badge-draft{background:rgba(245,158,11,.15);color:#f59e0b;border:1px solid rgba(245,158,11,.3);padding:2px 7px;border-radius:20px;font-size:.65rem;font-weight:600}
+.badge-pending{background:rgba(99,102,241,.15);color:#818cf8;border:1px solid rgba(99,102,241,.3);padding:2px 7px;border-radius:20px;font-size:.65rem;font-weight:600}
+input,textarea,select{background:#0f172a;border:1px solid #334155;color:#e2e8f0;border-radius:8px;padding:10px 14px;font-size:.875rem;width:100%;outline:none;transition:border-color .2s;font-family:inherit}
+input:focus,textarea:focus,select:focus{border-color:#6366f1}
+input::placeholder,textarea::placeholder{color:#475569}
